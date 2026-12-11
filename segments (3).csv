@@ -1,0 +1,20 @@
+dimension,segment,sessions,view_to_cart_pct,cart_to_purchase_pct
+Products viewed,1 product,219787,8.89,
+Products viewed,2 products,61401,12.7,
+Products viewed,3 to 4,53941,12.57,
+Products viewed,5 or more,57812,13.86,
+Price band,Under 50,75795,12.7,38.71
+Price band,50 to 150,105220,10.77,44.85
+Price band,150 to 400,121408,10.57,50.98
+Price band,400 and over,90082,9.21,53.05
+Category,Electronics,163513,12.7,54.26
+Category,Unknown,113054,10.18,38.47
+Category,Appliances,39122,11.17,45.42
+Category,Computers,25688,6.9,39.56
+Category,Apparel,16405,6.58,37.91
+Category,Furniture,11328,6.38,37.34
+Category,Auto,7471,9.09,39.32
+Category,Kids,6322,6.77,36.68
+Category,Construction,6110,8.2,32.93
+User type,Returning,295243,11.53,47.69
+User type,New,97698,8.28,43.71

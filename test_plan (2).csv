@@ -1,0 +1,12 @@
+item,value,type
+Baseline view-to-cart (primary metric),10.72%,Data
+Baseline cart-to-purchase (guardrail),46.93%,Data
+Baseline revenue per purchasing session (guardrail),345.32,Data
+Baseline overall conversion (guardrail),5.03%,Data
+Confidence and power,95% and 80%,Design
+Minimum detectable effect,5% relative (about +0.54 points),Assumption
+"Sessions per group at 3%, 5%, 10% uplift","147,176 / 53,440 / 13,644",Calculation
+Daily view sessions in the 5% sample,"about 20,681",Data (derived)
+Minimum duration,14 days,Design
+Randomisation,"By user, 50/50, fixed for the test",Design
+Variant,Similar-products module on the product page,Assumption
